@@ -1,0 +1,4 @@
+- Read `사이트_수정하기.md` before editing site content.
+- When adding a lecture to `assets/data.js`, also update the cumulative figures in `index.html`.
+- Do not publish the `배포물/` folder; it holds QR codes kept off the site.
+- Deploy changes with `git add .`, `git commit -m "내용 수정"`, then `git push`.
